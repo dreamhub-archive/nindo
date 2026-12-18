@@ -1,0 +1,209 @@
+//Orphan savefile buffer 'shirtblue' found on Mon Nov 05 18:22:14 2012
+shirtblue = 85
+//End of exported data.
+//Orphan savefile buffer 'Overlay' found on Mon Nov 05 18:22:14 2012
+Overlay = filedata("name=;ext=.dmi;length=6517;crc32=0x43cff4bb;encoding=base64",{"
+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
+EtlICbH1bgAAAABJRU5ErkJggg==
+"})
+//End of exported data.
+//Orphan savefile buffer 'Owner' found on Mon Nov 05 18:22:14 2012
+Owner = "Hyuuga, Theo"
+//End of exported data.
+//Orphan savefile buffer 'type' found on Mon Nov 05 18:22:14 2012
+type = /obj/Passives/Clans/Hyuuga/Hyuuga_Blood
+//End of exported data.
+//Orphan savefile buffer 'Owner' found on Mon Nov 05 18:22:14 2012
+Owner = "Hyuuga, Theo"
+//End of exported data.
+//Orphan savefile buffer 'Equipped' found on Mon Nov 05 18:22:14 2012
+Equipped = 1
+//End of exported data.
+//Orphan savefile buffer 'Can_Teach' found on Mon Nov 05 18:22:14 2012
+Can_Teach = list("")
+//End of exported data.
+//Orphan savefile buffer 'Owned' found on Mon Nov 05 18:22:14 2012
+Owned = 1
+//End of exported data.
+//Orphan savefile buffer 'Owned' found on Mon Nov 05 18:22:14 2012
+Owned = 1
+//End of exported data.
+//Orphan savefile buffer 'Pieces' found on Mon Nov 05 18:22:14 2012
+Pieces = list("")
+//End of exported data.
+//Orphan savefile buffer 'Can_Teach' found on Mon Nov 05 18:22:14 2012
+Can_Teach = list("")
+//End of exported data.
+//Orphan savefile buffer 'Can_Teach' found on Mon Nov 05 18:22:14 2012
+Can_Teach = list("")
+//End of exported data.
+//Orphan savefile buffer 'CantHave' found on Mon Nov 05 18:22:14 2012
+CantHave = list("")
+//End of exported data.
+//Orphan savefile buffer 'type' found on Mon Nov 05 18:22:14 2012
+type = /obj/Slots/Skillcards/Chakra_To_Feet
+//End of exported data.
+//Orphan savefile buffer 'type' found on Mon Nov 05 18:22:14 2012
+type = /obj/Inventory/Throwable_Weapons/Shuriken/Standard_Shuriken
+//End of exported data.
+//Orphan savefile buffer 'shirtgreen' found on Mon Nov 05 18:22:14 2012
+shirtgreen = 4
+//End of exported data.
+//Orphan savefile buffer 'Slot' found on Mon Nov 05 18:22:14 2012
+Slot = 3
+//End of exported data.
+//Orphan savefile buffer 'Amount' found on Mon Nov 05 18:22:14 2012
+Amount = 10
+//End of exported data.
+//Orphan savefile buffer 'CantHave' found on Mon Nov 05 18:22:14 2012
+CantHave = list("")
+//End of exported data.
+//Orphan savefile buffer 'Uses' found on Mon Nov 05 18:22:14 2012
+Uses = 1
+//End of exported data.
+//Orphan savefile buffer 'type' found on Mon Nov 05 18:22:14 2012
+type = /obj/Inventory/Gear/Forehead/Headband
+//End of exported data.
+//Orphan savefile buffer 'type' found on Mon Nov 05 18:22:14 2012
+type = /obj/Passives/Basic/Shape_Manipulation_Passives/Advanced_Shape_Manipulation
+//End of exported data.
+//Orphan savefile buffer 'Slot' found on Mon Nov 05 18:22:14 2012
+Slot = 3
+//End of exported data.
+//Orphan savefile buffer 'Owned' found on Mon Nov 05 18:22:14 2012
+Owned = 1
+//End of exported data.
+//Orphan savefile buffer 'Can_Teach' found on Mon Nov 05 18:22:14 2012
+Can_Teach = list("")
+//End of exported data.
+//Orphan savefile buffer 'Can_Teach' found on Mon Nov 05 18:22:14 2012
+Can_Teach = list("")
+//End of exported data.
+//Orphan savefile buffer 'type' found on Mon Nov 05 18:22:14 2012
+type = /obj/Passives/Basic/Shushin_Passives/Body_Flicker
+//End of exported data.
+//Orphan savefile buffer 'type' found on Mon Nov 05 18:22:14 2012
+type = /obj/Slots/Skillcards/Body_Flicker_Jutsu
+//End of exported data.
+//Orphan savefile buffer 'Owner' found on Mon Nov 05 18:22:14 2012
+Owner = "Hyuuga, Theo"
+//End of exported data.
+//Orphan savefile buffer 'Owner' found on Mon Nov 05 18:22:14 2012
+Owner = "Hyuuga, Theo"
+//End of exported data.
+//Orphan savefile buffer 'CantHave' found on Mon Nov 05 18:22:14 2012
+CantHave = list("")
+//End of exported data.

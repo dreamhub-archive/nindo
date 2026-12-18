@@ -1,0 +1,15 @@
+mob/NPC/Animals/Tigers
+	Species="Tigers"
+	Random_Walker=1
+	Random_Direction=1
+	Fear_Level=1
+	Mountain_Tiger
+		icon='Icons/NPCs/Animals/Tiger.dmi'
+		Vitality=2500
+		Max_Vitality=2500
+		Stamina=10000
+		Max_Stamina=10000
+		Physique=200
+		Max_Physique=200
+		pixel_x=-10
+		pixel_y=-10

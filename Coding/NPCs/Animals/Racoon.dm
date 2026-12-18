@@ -1,0 +1,11 @@
+mob/NPC/Animals/Racoon
+	Species="Racoons"
+	Random_Walker=1
+	Random_Direction=1
+	Fear_Level=3
+	Leaf_Village_Racoon
+		icon='Icons/NPCs/Animals/Racoon.dmi'
+		Vitality=25
+		Max_Vitality=25
+		Stamina=1000
+		Max_Stamina=1000

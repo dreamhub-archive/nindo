@@ -1,0 +1,135 @@
+mob/var/tmp
+	usemurderofcrows=0
+	Crow_Substitute=0
+mob/proc
+	Crow_Clone(MinusHandseals=0)
+		if(!MinusHandseals)
+			src.Handseals(10)
+			if(src.HandsSlipped) return
+			var/obj/Effects/SmokeCloud/S=new();S.loc=src.loc
+		var/mob/Clones/Clone/K=new();K.loc=src.loc;K.Owner=src;K.CloneType="Crow";K.density=1
+		K.icon=src.icon;K.overlays=src.overlays
+
+	Murder_Of_Crows(IfClone=0)
+		if(src.usemurderofcrows)
+			src<<"You call back the crows!"
+			for(var/mob/Jutsu/MurderCrows/S2 in world)
+				if(S2.Owner==src)
+					S2.Vitality=0;S2.Death(src)
+				src.usemurderofcrows=0
+			return
+		if(!IfClone)
+			src.Handseals(10)
+			if(src.HandsSlipped) return
+		src.usemurderofcrows=1
+		var/AmountOfCrows=rand(5,6)
+		if(IfClone)
+			AmountOfCrows=1
+		while(AmountOfCrows>0)
+			var/obj/Effects/SmokeCloud/S=new();S.loc=src.loc
+
+			var/mob/Jutsu/MurderCrows/A=new()
+			A.dir=EAST;A.Owner=src;A.loc=src.loc
+			var/mob/Jutsu/MurderCrows/B=new()
+			B.dir=WEST;B.Owner=src;B.loc=src.loc
+			var/mob/Jutsu/MurderCrows/C=new()
+			C.dir=SOUTH;C.Owner=src;C.loc=src.loc
+			var/mob/Jutsu/MurderCrows/D=new()
+			D.dir=NORTH;D.Owner=src;D.loc=src.loc
+			var/mob/Jutsu/MurderCrows/E=new()
+			E.dir=NORTHEAST;E.Owner=src;E.loc=src.loc
+			var/mob/Jutsu/MurderCrows/F=new()
+			F.dir=NORTHWEST;F.Owner=src;F.loc=src.loc
+			var/mob/Jutsu/MurderCrows/G=new()
+			G.dir=SOUTHWEST;G.Owner=src;G.loc=src.loc
+			var/mob/Jutsu/MurderCrows/H=new()
+			H.dir=SOUTHEAST;H.Owner=src;H.loc=src.loc
+			if(IfClone==1)
+				A.Owner=src.Owner;B.Owner=src.Owner;C.Owner=src.Owner;D.Owner=src.Owner
+				E.Owner=src.Owner;F.Owner=src.Owner;G.Owner=src.Owner;H.Owner=src.Owner
+			if(IfClone)
+				spawn(150)
+					A.Vitality=0;A.Death(src)
+					B.Vitality=0;B.Death(src)
+					C.Vitality=0;C.Death(src)
+					D.Vitality=0;D.Death(src)
+					E.Vitality=0;E.Death(src)
+					F.Vitality=0;F.Death(src)
+					G.Vitality=0;G.Death(src)
+					H.Vitality=0;H.Death(src)
+			walk(A,A.dir)
+			spawn(3)
+				walk(A,0)
+			walk(B,B.dir)
+			spawn(3)
+				walk(B,0)
+			walk(C,C.dir)
+			spawn(3)
+				walk(C,0)
+			walk(D,D.dir)
+			spawn(3)
+				walk(D,0)
+			walk(E,E.dir)
+			spawn(3)
+				walk(E,0)
+			walk(F,F.dir)
+			spawn(3)
+				walk(F,0)
+			walk(G,G.dir)
+			spawn(3)
+				walk(G,0)
+			walk(H,H.dir)
+			spawn(3)
+				walk(H,0)
+			AmountOfCrows--
+			sleep(8)
+		src<<"You summon a murder of crows!"
+		while(src.usemurderofcrows)
+			src.ChakraDrain(5000)
+			sleep(25)
+mob/proc/ExitCrows()
+	spawn(50)
+		usr.Murder_Of_Crows(2)
+		usr.firing=0;usr.Exit_Henge(1)
+mob/Jutsu/MurderCrows
+	name="Crows"
+	icon='Icons/Jutsu/Crows.dmi'
+	icon_state=""
+	density=0
+	layer=10
+	Sprinting=1
+	ASummon=1
+	Click()
+		if(usr.Crow_Substitute&&src.Owner==usr)
+			usr.Crow_Substitute=0
+			usr.Crow_Clone(1)
+			usr.Exit_Henge(1)
+			usr.loc=src.loc
+
+			usr.Oicon=usr.icon;usr.savedname=usr.name
+			usr.name=src.name
+			usr.Overlays=usr.overlays.Copy();usr.Underlays=usr.underlays.Copy()
+			usr.overlays=usr.overlays.Remove(usr.overlays);usr.underlays=usr.underlays.Remove(usr.underlays)
+
+			usr.icon=src.icon;usr.overlays+=src.overlays;usr.underlays+=src.underlays
+			usr.InHenge=1;usr.mouse_over_pointer=src.mouse_over_pointer;usr.firing=1
+			usr.ExitCrows()
+
+	New()
+		..()
+		src.icon=pick('Icons/Jutsu/Crows.dmi','Icons/Jutsu/Crows2.dmi')
+		src.pixel_x+=rand(-8,8);src.pixel_y+=rand(-8,8)
+		spawn(5)
+			while(src)
+				var/mob/O=src.Owner
+				step_to(src,O)
+				for(var/mob/M in src.loc)
+					if(M!=O)
+						sleep(1)
+						if(M.client)
+							if(M.target==src)
+								sleep(1)
+							else
+								M.DeleteTarget()
+							sleep(4)
+				sleep(rand(1,30))

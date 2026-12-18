@@ -1,0 +1,13 @@
+obj/Slots
+	Skillcards
+		Akametsuki
+			icon_state="Akametsuki"
+			Activate(mob/M)
+				if(M.Akametsuki)
+					M.Akametsuki()
+					src.DelayIt(100,M)
+					return
+				if(M.knockedout)
+					return
+				M.Akametsuki()
+				src.Uses+=1

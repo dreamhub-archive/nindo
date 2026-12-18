@@ -1,0 +1,17 @@
+obj/Inventory
+	Gear
+		Eyewear
+			EquipmentType="Eyes"
+			icon_state="Glasses"
+			Square_Glasses
+				Path="Eyewear/Square_Glasses"
+				icon_state="Glasses"
+				Overlay='Icons/Player/Clothes/Glasses/Hipster_Glasses.dmi'
+			Round_Glasses
+				Path="Eyewear/Round_Glasses"
+				icon_state="Glasses"
+				Overlay='Icons/Player/Clothes/Glasses/Kabuto_Glasses.dmi'
+			Sunglasses
+				Path="Eyewear/Sunglasses"
+				icon_state="Sunglasses"
+				Overlay='Icons/Player/Clothes/Glasses/Sunglasses.dmi'

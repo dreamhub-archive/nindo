@@ -1,0 +1,89 @@
+mob/var/tmp/Ride=0
+mob/Summons/Controllable_Summons
+	Slugs
+		Katsuya
+			icon='Icons/NPCs/Summons/Slugs/Katsuya.dmi'
+			name="Katsuya"
+			Max_Vitality=10000
+			Vitality=10000
+			Max_Chakra=100000
+			Chakra=100000
+			Stamina=20000
+			Max_Stamina=20000
+			Physique=200
+			Max_Physique=200
+			Capacity=200
+			Max_Capacity=200
+			Control=340
+			Max_Control=340
+
+			Rideable=1
+			New()
+				..()
+				spawn()
+					src.pixel_x-=33
+			verb
+				Command()
+					set src in oview(1)
+					set hidden=1
+					if(src.Owner==usr)
+						if(usr.Ride)
+							usr.Ride=0;return
+						else
+							usr.Ride=1
+							while(usr.Ride)
+								usr.layer=src.layer+1
+								usr.Frozen=1
+								sleep(1)
+							usr.y-=2
+							usr.layer=MOB_LAYER
+			Move()
+				..()
+				var/mob/O = src.Owner
+				if(O.Ride)
+					O.loc=src.loc
+					O.y+=2
+					O.dir=src.dir
+	Fairy
+		Joy
+			icon='Icons/NPCs/Summons/Fairy/Joy.dmi'
+			layer=MOB_LAYER+1
+			density=0
+			New()
+				..()
+				spawn()
+					while(src)
+						for(var/mob/M in oview(1,src))
+							spawn()
+								if(M.Vitality<M.Max_Vitality)
+									M.Vitality+=rand(1,5)
+						sleep(10)
+		Ene
+			icon='Icons/NPCs/Summons/Fairy/Ene.dmi'
+			layer=MOB_LAYER+1
+			density=0
+			New()
+				..()
+				spawn()
+					while(src)
+						for(var/mob/M in oview(1,src))
+							if(M.Chakra<M.Max_Chakra)
+								M.Chakra+=rand(1,5)
+						sleep(10)
+		Nega
+			icon='Icons/NPCs/Summons/Fairy/Nega.dmi'
+			layer=MOB_LAYER+1
+			density=0
+			New()
+				..()
+				spawn()
+					while(src)
+						for(var/mob/M in oview(1,src))
+							M.Vitality-=rand(5,25)
+							M.Chakra-=rand(5,25)
+							M.Stamina-=rand(5,25)
+						sleep(10)
+		Inf
+			icon='Icons/NPCs/Summons/Fairy/Inf.dmi'
+			layer=MOB_LAYER+1
+			density=0

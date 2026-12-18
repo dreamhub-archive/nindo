@@ -1,0 +1,16 @@
+mob/NPC/Generic_Talkers
+	Iroh_Villagers
+	Tea_Villagers
+		Mystic_Forest
+		Mystic_Swamp
+	Leaf_Villagers
+		Village="Leaf"
+	Rain_Villagers
+		Village="Rain"
+	Rock_Villagers
+		Village="Rock"
+	Sound_Villagers
+		Village="Sound"
+		Oasis_Town
+	Random_Villages
+		Passing_Village

@@ -1,0 +1,9 @@
+obj/Inventory
+	Gear
+		Legs
+			EquipmentType="Legs"
+			Pants
+				Path="Legs/Pants"
+				icon_state="Pants"
+				Overlay='Icons/Player/Clothes/0Pants/Pants.dmi'
+				Build_Your_Own_Pants

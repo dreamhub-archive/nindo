@@ -1,0 +1,12 @@
+mob/var/tmp
+	Aquatic=0
+mob/NPC/Animals/Crocodile
+	Species="Crocodile"
+	Random_Walker=1
+	Random_Direction=1
+	Fear_Level=1
+	Mystic_Forest_Crocodile
+		icon='Icons/NPCs/Animals/Crocodile.dmi'
+		pixel_y=-32
+		pixel_x=-32
+		Aquatic=1

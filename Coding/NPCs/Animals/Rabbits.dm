@@ -1,0 +1,11 @@
+mob/NPC/Animals/Rabbits
+	Species="Rabbit"
+	Random_Walker=1
+	Random_Direction=1
+	Fear_Level=3
+	Mountain_White_Rabbit
+		icon='Icons/NPCs/Animals/Bunny.dmi'
+		Vitality=25
+		Max_Vitality=25
+		Stamina=100
+		Max_Stamina=100

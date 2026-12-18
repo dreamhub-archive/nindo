@@ -1,0 +1,17 @@
+mob/NPC/Animals/Deer
+	Species="Deer"
+	Random_Walker=1
+	Random_Direction=1
+	Fear_Level=3
+	Leaf_Forest_Deer
+		icon='Icons/NPCs/Animals/DoeDeer.dmi'
+		Vitality=100
+		Max_Vitality=100
+		Stamina=5000
+		Max_Stamina=5000
+	Mountain_Deer
+		icon='Icons/NPCs/Animals/DoeDeer.dmi'
+		Vitality=100
+		Max_Vitality=100
+		Stamina=5000
+		Max_Stamina=5000

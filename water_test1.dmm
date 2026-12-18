@@ -1,0 +1,5 @@
+"a" = (/obj/Landscape/Ferns{name = "Underwater (Bopa)"; icon_state = "Herbs3"; layer = 1; AOriginal_Icon_State = "Herbs3"; ASeasonal = ""; APath = "Bopa"},/turf/Landscape/Dirt{icon_state = "Middle3"; layer = 1},/turf/Landscape/Water{name = "Deep Water"; DeepWater = 1},/area)
+
+(1,1,1) = {"
+a
+"}

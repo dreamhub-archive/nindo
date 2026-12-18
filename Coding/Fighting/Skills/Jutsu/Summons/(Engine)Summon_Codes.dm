@@ -1,0 +1,38 @@
+mob/Summons
+	ASummon=1
+	var
+		Healer=0
+		SameTile=0
+	Controllable_Summons
+		var
+			Rideable=0
+		New()
+			..()
+			spawn()
+				while(src.Healer)
+					sleep(1)
+					for(var/mob/M in src.loc)
+						if(M==src.target)
+							if(src.Healer==2)
+								if(M.Chakra<M.Max_Chakra)
+									M.Chakra+=src.Control
+							else
+								if(M.Vitality<M.Max_Vitality)
+									M.Vitality+=src.Control/10
+								if(M.Stamina<M.Max_Stamina)
+									M.Stamina+=src.Control
+
+		Bump(mob/M)
+			..()
+			if(istype(M,/mob/))
+				if(M==Owner||M.name==src.name)
+					if(src.SameTile)
+						src.loc=M.loc
+					else
+						return
+				else
+					if(M.knockedout||src.AttackDelay||src.Healer)
+						return
+					src.AttackDelay=1;flick("Attack",src);src.Attacking(M,"Hands")
+					sleep(11-src.Swift);src.AttackDelay=0;return
+	NPC_Summons
